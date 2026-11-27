@@ -111,6 +111,13 @@ A Postman collection is also included in the repository.
 GitHub: [@Nitiii09](https://github.com/Nitiii09)
 
 Project Repository: [Journal-App](https://github.com/Nitiii09/Journal-App)
+## Screenshots
+
+### Login
+![Daymark Login](Screenshots/login.png)
+
+### Sign Up
+![Daymark Signup](Screenshots/signup.png)
 
 
 
